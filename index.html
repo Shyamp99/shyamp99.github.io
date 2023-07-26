@@ -47,15 +47,6 @@
                         $(tag).addClass("list-links");
                     }
                     
-                    // $("a").css("cssText", "-webkit-text-fill-color: white !important");
-                    // $("a").css("cssText", "background: white");
-                    // $("a").css("cssText", "background-clip: text");
-                    // $("a").css("cssText", "-webkit-background-clip: text");
-                    // $("a").hover(function() {
-                    //     $(this).css("color","#4ECCA3 !important");
-                    //     $(this).css("-webkit-text-fill-color","white"); 
-                    // });
-                    console.log("test");
                 }
             }
             );
@@ -67,9 +58,6 @@
                 // console.log(tags);
                 for (var i = 0; i < tags.length; i++) {
                     var nav_tag = tags[i];
-                    // console.log("i = "+i);
-                    // console.log($(nav_tag).position().top);
-                    // console.log(pageTop);
                     if ($(nav_tag).position().top <= 150+((pageTop+pageBottom)/2) && $(nav_tag).position().top >=((pageTop+pageBottom)/2)-150) {
                         // $(".intro-nav").removeClass("visible")
                         $(nav_tag).addClass("visible");
@@ -79,7 +67,6 @@
 
                     } else {  
                         $(nav_tag).removeClass("visible");
-                        // $(".intro-nav").addClass("visible");
                     }
                 }
             })
@@ -101,7 +88,7 @@
                 </div> 
                 <div class = "intro-blurb">
                     <span class="fade-in"> 
-                    <a href="https://youtu.be/rEq1Z0bjdwc?t=6" target= "_blank"  id = "general-kenobi"> Hello There </a>  <!--onclick="document.getElementById('general-kenobi').innerHTML='Hello There ... General Kenobi';"     <span id = "kenobi">... General Kenobi</span></a> -->
+                    <a href="https://youtu.be/rEq1Z0bjdwc?t=6" target= "_blank"  id = "general-kenobi">Hello There,</a>  <!--onclick="document.getElementById('general-kenobi').innerHTML='Hello There ... General Kenobi';"     <span id = "kenobi">... General Kenobi</span></a> -->
                     <br>
                     I am Shyam Patel: a developer, bio nerd, regular nerd, and minimalist. 
                     <br>
@@ -122,7 +109,7 @@
                     About me 
                 </div>
                 <div class = "content-block">
-                    I'm a software engineer with a keen interest in <a href="https://en.wikipedia.org/wiki/Bioinformatics" target= "_blank">bioinformatics</a> and artificial intelligence. When I am not coding, you can usually find me baking, learning music production or reading. I am currently reading <a href="https://shepherd.com/book/option-volatility-and-pricing" target = "_blank">Sheldon Natenberg's Option Volatility and Pricing (2nd ed.)</a> and <a href="https://www.penguinrandomhouse.com/books/669586/immune-by-philipp-dettmer/" target = "_blank">Immune by Philipp Dettmer (Kurzgesagt)</a>.
+                    I'm a software engineer with a keen interest in <a href="https://en.wikipedia.org/wiki/Bioinformatics" target= "_blank">bioinformatics</a>, artificial intelligence and low level programming. When I'm not coding, you can usually find me baking, reading, or stressing over <a href="https://en.wikipedia.org/wiki/Borussia_Dortmund">Borussia Dortmund's</a> utter lack of consistency (the 22/23 season &#128566;). I'm currently reading <a href="https://www.goodreads.com/book/show/18606973-option-volatility-and-pricing" target = "_blank">Sheldon Natenberg's Option Volatility and Pricing (2nd ed.)</a> and <a href="https://www.goodreads.com/en/book/show/57423646" target = "_blank">Immune by Philipp Dettmer (Kurzgesagt)</a>.
                 </div>
             </main>
         </div>
