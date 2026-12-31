@@ -393,8 +393,8 @@ li {
     display: inline-block;
     font-weight: 300; 
     font-size: 1.2043512043512044vh;
-    color:rgb(124, 124, 124);
-    -webkit-text-fill-color:rgb(124, 124, 124);
+    color:rgb(166, 166, 166);
+    -webkit-text-fill-color:rgb(166, 166, 166);
     width: 36vw;
 }
 
@@ -521,3 +521,38 @@ li {
       opacity:1;
   } 
  }
+
+/* Section layout: label and content share one row, so the label can stay
+   pinned for exactly as long as its content is on screen. */
+.general-block, .extended-general-block, .final-block { height: auto; }
+.final-block { min-height: 60vh; }
+.container { display: flex; align-items: flex-start; width: 100%; }
+.container > .general-nav {
+    flex: 0 0 16.5vw;
+    box-sizing: border-box;
+    height: auto;
+    top: 40vh;
+    line-height: 2.4864vh;
+}
+.container > .content-block, .container > .list-block { margin-top: 0; }
+.list-block > ul > li:first-child .list-elem-name { margin-top: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+    .general-nav { transition: none; }
+    .fade-in { animation: none; opacity: 1; }
+}
+
+/* One equal gap (a full screen) between the content of every section. */
+.general-block, .extended-general-block, .final-block { margin-top: 100vh; }
+#about-me { margin-top: 77vh; }
+
+/* Phones: give 00 the same label line spacing and column positions as 01. */
+@media (max-width: 800px) and (hover: none) and (pointer: coarse) {
+    .intro-nav { line-height: 2.4864vh; left: calc(24.5% - 1.3vw); }
+    .intro-blurb { left: calc(40.7% + 4.9vw); width: 55vw; }
+}
+
+/* One-glyph font for the neutral face. Because it is real text, it takes the
+   link color and follows the hover sweep like every other character. */
+@font-face { font-family: 'face'; src: url(data:font/ttf;base64,AAEAAAAKAIAAAwAgT1MvMiD3MjIAAAEoAAAAYGNtYXAADOBTAAABkAAAADRnbHlmTk62XwAAAcwAAADKaGVhZDG60WoAAACsAAAANmhoZWEHCgNpAAAA5AAAACRobXR4BdwARgAAAYgAAAAIbG9jYQBlAAAAAAHEAAAABm1heHAACABGAAABCAAAACBuYW1lPj2NZgAAApgAAABXcG9zdGJpaWYAAALwAAAAKwABAAAAAQAAB4lwtV8PPPUAAwPoAAAAAOddxvEAAAAA513G8QBG/6YDogMCAAAAAwACAAAAAAAAAAEAAAMg/zgAAAPoAEYARgOiAAEAAAAAAAAAAAAAAAAAAAACAAEAAAACAEQABQAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAwLuAZAABQAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAPz8/PwAA4ADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAB9AAAA+gARgAAAAIAAAADAAAAFAADAAEAAAAUAAQAIAAAAAQABAABAADgAP//AADgAP//IAEAAQAAAAAAAAAAAGUAAAAFAEb/pgOiAwIADwAfAC8APwBDAAABFAcGIyInJjU0NzYzMhcWBzQnJiMiBwYVFBcWMzI3NiUUBwYjIicmNTQ3NjMyFxYFFAcGIyInJjU0NzYzMhcWATUhFQOifn6ysn5+fn6ysn5+VWVlj49lZWVlj49lZf5LEREYGBEREREYGBERASwRERgYERERERgYERH+fAFoAVSyfn5+frKyfn5+frKPZWVlZY+PZWVlZf0YERERERgYERERERgYERERERgYEREREf63UFAAAAAAAAQANgABAAAAAAABAAQAAAABAAAAAAACAAcABAADAAEECQABAAgACwADAAEECQACAA4AE2ZhY2VSZWd1bGFyAGYAYQBjAGUAUgBlAGcAdQBsAGEAcgAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAABAgRmYWNlAA==) format('truetype'); }
+a span.face { font-family: 'face'; }
